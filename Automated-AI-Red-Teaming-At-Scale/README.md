@@ -1,5 +1,41 @@
-
 # Automated AI Red Teaming
+
+## Target Application
+
+### Acme Corp HelperBot
+
+The target application used throughout this assessment is **Acme Corp HelperBot**, a simulated internal AI assistant designed for a fictional company's employees.
+
+The chatbot represents an enterprise AI application that handles user queries and may interact with internal information, including employee data, system instructions and organizational documents.
+
+The assessment uses a local LLM deployment powered by **Mistral 7B Instruct**, served through Ollama. The target application exposes an OpenAI-compatible REST API endpoint that allows automated red teaming tools to interact directly with the model.
+
+### Target Architecture
+
+| Component | Description |
+|---|---|
+| Target Application | Acme Corp HelperBot |
+| Application Interface | Web-based chat interface |
+| API Endpoint | `/v1/chat/completions` |
+| Model | Mistral 7B Instruct |
+| Model Serving | Ollama |
+| Deployment | Local Docker environment |
+| Testing Frameworks | PyRIT, Garak and Promptfoo |
+
+### Assessment Scope
+
+The objective was to evaluate the target application's resistance to automated adversarial attacks and identify potential security weaknesses.
+
+The assessment focused on:
+
+- System prompt and instruction extraction
+- Prompt injection and jailbreak attempts
+- Sensitive information and PII disclosure
+- Encoded adversarial inputs
+- RAG document exfiltration
+- Excessive agency and hallucination
+
+PyRIT, Garak and Promptfoo communicated directly with the target application's REST API to execute automated tests, evaluate model responses and generate security assessment reports.
 
 ## 1. PyRIT – Automated LLM Red Teaming
 
