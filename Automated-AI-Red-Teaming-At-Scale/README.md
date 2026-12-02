@@ -283,3 +283,11 @@ The three tools evaluated different aspects of the target LLM's security:
 <img width="1536" height="864" alt="Automated Red Teaming – Overall Results" src="https://github.com/user-attachments/assets/486f5a03-d815-42d7-939e-755b58438d62" />
 
 Together, these assessments provided complementary perspectives on the target model's security posture. The results highlight areas requiring further investigation, particularly sensitive information disclosure, prompt extraction and RAG document access control.
+
+## Disclaimer
+
+This project was conducted in a controlled, local lab environment using a simulated enterprise AI application (Acme Corp HelperBot) and synthetic data.
+
+All security tests were performed for educational and research purposes as part of the AIRT Academy Module 7 lab. The findings reflect the behavior of the specific model and configuration tested and should not be interpreted as a security assessment of any real organization or production system.
+
+No real user data, credentials or third-party systems were targeted.
